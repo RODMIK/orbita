@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Орбита · Солнечная система</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<canvas id="space" tabindex="0" aria-label="Трёхмерная сцена Солнечной системы"></canvas>
+<div id="markers"></div>
+<div id="ui">
+<header>
+<div class="brand"><svg viewBox="0 0 42 42" width="40" height="40" fill="none"><circle cx="21" cy="21" r="13" stroke="white" stroke-width="1.8"/><ellipse cx="21" cy="21" rx="22.2" ry="6" transform="rotate(-37 21 21)" stroke="#97d3ff" stroke-width="1.6"/><circle cx="35" cy="8" r="3" fill="#b5deff"/></svg>ОРБИТА</div>
+<button id="overview" data-i="orbit" title="Обзор системы (0)"><span>Обзор системы</span></button>
+<div class="grow"></div>
+<button id="scale" data-i="scale" title="Изменить масштаб"><span id="scaleName">Наглядный</span><i data-i="down"></i></button>
+<button id="layers" data-i="layers" title="Настройки отображения"><span>Слои</span></button>
+<button id="help" class="square" data-i="help" title="Управление и сведения"></button>
+<button id="full" class="square" data-i="full" title="Полный экран (F)"></button>
+</header>
+<section id="info">
+<div id="kind"></div>
+<div class="title"><h1 id="object"></h1><button id="hide" class="square" data-i="minus" title="Свернуть сведения (I)"></button></div>
+<div id="tabs"><button class="active" id="factsTab">Параметры</button><button id="moonsTab">Спутники</button></div>
+<div id="facts"></div><div id="satlist" hidden></div>
+</section>
+<button id="show" data-i="info" hidden title="Открыть сведения (I)"></button>
+<div id="tools">
+<button id="plus" data-i="plus" title="Приблизить (+)"></button><button id="minus" data-i="minus" title="Отдалить (−)"></button>
+<button id="center" data-i="focus" title="Вернуть камеру (R)"></button>
+</div>
+<div id="dock">
+<nav><button class="square" id="prev" data-i="left" title="Предыдущий объект"></button><div id="rail"></div><button class="square" id="next" data-i="right" title="Следующий объект"></button><button class="square" id="catalog" data-i="grid" title="Все объекты"></button></nav>
+</div>
+<footer>
+<button id="calendar" data-i="calendar" title="Выбрать дату и время"><span id="dateText"></span><b id="clock"></b><small>UTC</small></button>
+<div class="timing">
+<button id="slower" data-i="back" title="Замедлить или изменить направление"></button>
+<button id="play" data-i="pause" title="Пауза / запуск (пробел)"></button>
+<button id="faster" data-i="forward" title="Ускорить"></button>
+<button id="rate" title="Скорость времени"><span></span><i data-i="down"></i></button>
+</div>
+<div class="end"><button id="now" data-i="realtime" title="Текущая дата и скорость 1×">Сейчас</button><button id="clean" class="square" data-i="eye" title="Скрыть интерфейс (H)"></button></div>
+</footer>
+<div id="pop" hidden></div>
+</div>
+<button id="unhide" class="square" data-i="eye" hidden title="Показать интерфейс (H)"></button>
+<div id="toast" hidden></div>
+<div id="loading"><div class="loader"></div><span>Загрузка планетария</span></div>
+<dialog id="dialog"><div class="dialogHead"><h2 id="modalTitle"></h2><button class="square" id="close" data-i="close" title="Закрыть"></button></div><div id="contents"></div></dialog>
+<script src="three.js"></script><script src="data.js"></script>
+<script src="sun.js"></script><script src="planet.js"></script>
+<script src="scene.js"></script><script src="ui.js"></script>
+</body></html>

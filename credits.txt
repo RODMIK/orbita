@@ -1,0 +1,154 @@
+ОРБИТА   /   ИСТОЧНИКИ И БЛАГОДАРНОСТИ
+
+Данные
+NASA/JPL Solar System Dynamics, Approximate Positions of the Planets, таблица 1
+https://ssd.jpl.nasa.gov/planets/approx_pos.html
+https://ssd.jpl.nasa.gov/planets/phys_par.html
+https://ssd.jpl.nasa.gov/sats/elem/
+https://ssd.jpl.nasa.gov/sats/phys_par/
+https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html
+https://science.nasa.gov/solar-system/
+https://science.nasa.gov/image-article/apod/apod-2026-august-11-six-moons-of-saturn/
+Лунная теория — сокращённый ряд по Jean Meeus, Astronomical Algorithms, глава 47.
+
+Карты Solar System Scope
+https://www.solarsystemscope.com/textures/
+CC BY 4.0 • https://creativecommons.org/licenses/by/4.0/
+Земля (день, ночь, облака, нормали и зеркальное отражение), Меркурий, атмосфера Венеры, Марс, Юпитер, Сатурн с кольцами, Уран, Нептун, Луна и Млечный Путь. Карты используют данные и изображения NASA. Художественные карты Хаумеа, Макемаке и Эриды также от Solar System Scope. Варианты для предпросмотра уменьшены, TIFF преобразованы в PNG. Освещение и цвет меняются шейдерами при показе.
+
+Рельеф Луны
+NASA's Scientific Visualization Studio / NASA GSFC / Arizona State University / MIT
+CGI Moon Kit, Ernie Wright, LRO LOLA
+https://svs.gsfc.nasa.gov/4720/
+https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/ldem_3_8bit.jpg
+
+Celestia Content
+https://github.com/CelestiaProject/CelestiaContent
+https://github.com/CelestiaProject/CelestiaContent/blob/master/README
+Полноразмерные карты из textures/hires, для Умбриэля, Титании, Оберона и карт нормалей использованы textures/medres. Уменьшенные копии с теми же условиями, что и соответствующие исходники. При отображении в модели используются проекция на сферу, анимация и световые эффекты. Отдельные карты сохраняют собственные лицензии.
+Courtesy NASA/JPL-Caltech.
+• FarGetaNik, USGS DEM — карты нормалей Меркурия, Луны, Марса, Цереры и Плутона.
+• FarGetaNik, SevenSpheres, NASA — поверхность Цереры.
+• FarGetaNik, Paul Schenk, NASA/JPL, Björn Jónsson — Мимас, Энцелад, Тефия, Диона, Рея и Япет.
+• John van Vliet — Европа. Askaniy и John van Vliet — Каллисто.
+• Карты Плутона и Харона распространяются на условиях CC BY-NC-SA 3.0. Для коммерческого использования проекта их следует заменить или получить отдельное разрешение правообладателей.
+
+https://creativecommons.org/licenses/by/3.0/
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by-sa/4.0/
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Индивидуальные сведения об авторах из Celestia Content
+
+
+ariel.jpg.license
+SPDX-FileCopyrightText: 2024-2026 ItzImcool
+SPDX-FileCopyrightText: 2020 Paul Schenk
+SPDX-FileCopyrightText: NASA / JPL / Ted Stryk
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+
+charon.jpg.license
+SPDX-FileCopyrightText: 2018 Askaniy Anpilogov
+
+SPDX-License-Identifier: CC-BY-NC-SA-3.0
+
+deimos.jpg.license
+SPDX-FileCopyrightText: Stooke. P., Stooke Small Bodies Maps V3.0. MULTI-SA-MULTI-6-STOOKEMAPS-V3.0. NASA Planetary Data System, 2015.
+
+SPDX-License-Identifier: CC0-1.0
+
+ganymede.jpg.license
+SPDX-FileCopyrightText: 2019 Askaniy Anpilogov
+SPDX-FileCopyrightText: NASA/JPL-Caltech/ASI/USGS
+SPDX-FileCopyrightText: NASA/JPL-Caltech/Björn Jónsson
+SPDX-FileCopyrightText: NASA/JPL-Caltech/SwRI/MSSS/Brian Swift
+
+SPDX-License-Identifier: CC-BY-3.0
+
+io.png.license
+SPDX-FileCopyrightText: 2024-2025 ItzImcool
+SPDX-FileCopyrightText: NASA/JPL-Caltech/ASI/USGS
+SPDX-FileCopyrightText: NASA / JPL / SwRI / MSSS / Gerald Eichstädt / Jason Perry / John Rogers
+SPDX-FileCopyrightText: 2026 AstroChara
+
+SPDX-License-Identifier: CC-BY-4.0
+
+miranda.jpg.license
+SPDX-FileCopyrightText: 2025-2026 ItzImcool
+SPDX-FileCopyrightText: 2020 Paul Schenk
+SPDX-FileCopyrightText: NASA / JPL / Ted Stryk
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+
+oberon.jpg.license
+SPDX-FileCopyrightText: 2025-2026 ItzImcool
+SPDX-FileCopyrightText: 2020 Paul Schenk
+SPDX-FileCopyrightText: NASA / JPL / Ted Stryk
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+
+phobos.jpg.license
+SPDX-FileCopyrightText: 2019 Askaniy Anpilogov
+SPDX-FileCopyrightText: Stooke. P., Stooke Small Bodies Maps V3.0. MULTI-SA-MULTI-6-STOOKEMAPS-V3.0. NASA Planetary Data System, 2015
+
+SPDX-License-Identifier: CC-BY-3.0
+
+pluto.jpg.license
+SPDX-FileCopyrightText: 2018 Askaniy Anpilogov
+
+SPDX-License-Identifier: CC-BY-NC-SA-3.0
+
+titan-clouds.jpg.license
+SPDX-FileCopyrightText: Gordan Ugarković
+SPDX-FileCopyrightText: Kevin M. Gill
+SPDX-FileCopyrightText: 2025 ShadowDragon777
+SPDX-FileCopyrightText: 2026 AstroChara
+
+SPDX-License-Identifier: CC-BY-4.0
+
+titania.jpg.license
+SPDX-FileCopyrightText: 2025-2026 ItzImcool
+SPDX-FileCopyrightText: 2020 Paul Schenk
+SPDX-FileCopyrightText: NASA / JPL / Ted Stryk
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+
+triton.jpg.license
+SPDX-FileCopyrightText: 2018 Askaniy Anpilogov
+SPDX-FileCopyrightText: NASA/JPL-Caltech/ASI/USGS
+
+SPDX-License-Identifier: CC-BY-3.0
+
+umbriel.jpg.license
+SPDX-FileCopyrightText: 2025-2026 ItzImcool
+SPDX-FileCopyrightText: 2020 Paul Schenk
+SPDX-FileCopyrightText: 2006 Phil Stooke
+SPDX-FileCopyrightText: NASA / JPL / Ted Stryk
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+
+Three.js r160   https://threejs.org/
+
+The MIT License
+
+Copyright © 2010-2023 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
